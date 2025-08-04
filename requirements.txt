@@ -1,0 +1,16 @@
+# Core dependencies for synthetic document generator
+PyMuPDF>=1.23.0
+faker>=19.0.0
+
+# GCP Document AI for rasterized PDF processing
+google-cloud-documentai>=2.20.0
+
+# Environment variables
+python-dotenv>=1.0.0
+dotenv
+
+# CLI interface (optional)
+click>=8.1.0
+
+# Additional utilities
+pathlib2>=2.3.7; python_version < "3.4"
